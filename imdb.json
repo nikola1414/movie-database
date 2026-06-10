@@ -1,0 +1,3233 @@
+{
+    "movies": [
+        {
+            "movie": {
+                "series_title": "The Hangover",
+                "released_year": 2009,
+                "runtime": 100,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Todd Phillips",
+                "stars": [
+                    "Zach Galifianakis",
+                    "Bradley Cooper",
+                    "Justin Bartha",
+                    "Ed Helms"
+                ],
+                "no_of_votes": 717559,
+                "genres": [
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Skyfall",
+                "released_year": 2012,
+                "runtime": 143,
+                "imdb_rating": 7.7,
+                "meta_score": 81,
+                "director": "Sam Mendes",
+                "stars": [
+                    "Daniel Craig",
+                    "Javier Bardem",
+                    "Naomie Harris",
+                    "Judi Dench"
+                ],
+                "no_of_votes": 630614,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Silver Linings Playbook",
+                "released_year": 2012,
+                "runtime": 122,
+                "imdb_rating": 7.7,
+                "meta_score": 81,
+                "director": "David O. Russell",
+                "stars": [
+                    "Bradley Cooper",
+                    "Jennifer Lawrence",
+                    "Robert De Niro",
+                    "Jacki Weaver"
+                ],
+                "no_of_votes": 661871,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Argo",
+                "released_year": 2012,
+                "runtime": 120,
+                "imdb_rating": 7.7,
+                "meta_score": 86,
+                "director": "Ben Affleck",
+                "stars": [
+                    "Ben Affleck",
+                    "Bryan Cranston",
+                    "John Goodman",
+                    "Alan Arkin"
+                ],
+                "no_of_votes": 572581,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "(500) Days of Summer",
+                "released_year": 2009,
+                "runtime": 95,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "Marc Webb",
+                "stars": [
+                    "Zooey Deschanel",
+                    "Joseph Gordon-Levitt",
+                    "Geoffrey Arend",
+                    "Chloë Grace Moretz"
+                ],
+                "no_of_votes": 472242,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Harry Potter and the Deathly Hallows: Part 1",
+                "released_year": 2010,
+                "runtime": 146,
+                "imdb_rating": 7.7,
+                "meta_score": 65,
+                "director": "David Yates",
+                "stars": [
+                    "Daniel Radcliffe",
+                    "Emma Watson",
+                    "Rupert Grint",
+                    "Bill Nighy"
+                ],
+                "no_of_votes": 479120,
+                "genres": [
+                    "Adventure",
+                    "Family",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Gake no ue no Ponyo",
+                "released_year": 2008,
+                "runtime": 101,
+                "imdb_rating": 7.7,
+                "meta_score": 86,
+                "director": "Hayao Miyazaki",
+                "stars": [
+                    "Cate Blanchett",
+                    "Matt Damon",
+                    "Liam Neeson",
+                    "Tomoko Yamaguchi"
+                ],
+                "no_of_votes": 125317,
+                "genres": [
+                    "Animation",
+                    "Adventure",
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Frost/Nixon",
+                "released_year": 2008,
+                "runtime": 122,
+                "imdb_rating": 7.7,
+                "meta_score": 80,
+                "director": "Ron Howard",
+                "stars": [
+                    "Frank Langella",
+                    "Michael Sheen",
+                    "Kevin Bacon",
+                    "Sam Rockwell"
+                ],
+                "no_of_votes": 103330,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "History"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Papurika",
+                "released_year": 2006,
+                "runtime": 90,
+                "imdb_rating": 7.7,
+                "meta_score": 81,
+                "director": "Satoshi Kon",
+                "stars": [
+                    "Megumi Hayashibara",
+                    "Tôru Emori",
+                    "Katsunosuke Hori",
+                    "Tôru Furuya"
+                ],
+                "no_of_votes": 71379,
+                "genres": [
+                    "Animation",
+                    "Drama",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Changeling",
+                "released_year": 2008,
+                "runtime": 141,
+                "imdb_rating": 7.7,
+                "meta_score": 63,
+                "director": "Clint Eastwood",
+                "stars": [
+                    "Angelina Jolie",
+                    "Colm Feore",
+                    "Amy Ryan",
+                    "Gattlin Griffith"
+                ],
+                "no_of_votes": 239203,
+                "genres": [
+                    "Biography",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Flipped",
+                "released_year": 2010,
+                "runtime": 90,
+                "imdb_rating": 7.7,
+                "meta_score": 45,
+                "director": "Rob Reiner",
+                "stars": [
+                    "Madeline Carroll",
+                    "Callan McAuliffe",
+                    "Rebecca De Mornay",
+                    "Anthony Edwards"
+                ],
+                "no_of_votes": 81446,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Toki o kakeru shôjo",
+                "released_year": 2006,
+                "runtime": 98,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Mamoru Hosoda",
+                "stars": [
+                    "Riisa Naka",
+                    "Takuya Ishida",
+                    "Mitsutaka Itakura",
+                    "Ayami Kakiuchi"
+                ],
+                "no_of_votes": 60368,
+                "genres": [
+                    "Animation",
+                    "Adventure",
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Death Note: Desu nôto",
+                "released_year": 2006,
+                "runtime": 126,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Shûsuke Kaneko",
+                "stars": [
+                    "Tatsuya Fujiwara",
+                    "Ken'ichi Matsuyama",
+                    "Asaka Seto",
+                    "Yû Kashii"
+                ],
+                "no_of_votes": 28630,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "This Is England",
+                "released_year": 2006,
+                "runtime": 101,
+                "imdb_rating": 7.7,
+                "meta_score": 86,
+                "director": "Shane Meadows",
+                "stars": [
+                    "Thomas Turgoose",
+                    "Stephen Graham",
+                    "Jo Hartley",
+                    "Andrew Shim"
+                ],
+                "no_of_votes": 115576,
+                "genres": [
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Ex Machina",
+                "released_year": 2014,
+                "runtime": 108,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Alex Garland",
+                "stars": [
+                    "Alicia Vikander",
+                    "Domhnall Gleeson",
+                    "Oscar Isaac",
+                    "Sonoya Mizuno"
+                ],
+                "no_of_votes": 474141,
+                "genres": [
+                    "Drama",
+                    "Sci-Fi",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Efter brylluppet",
+                "released_year": 2006,
+                "runtime": 120,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Susanne Bier",
+                "stars": [
+                    "Mads Mikkelsen",
+                    "Sidse Babett Knudsen",
+                    "Rolf Lassgård",
+                    "Neeral Mulchandani"
+                ],
+                "no_of_votes": 32001,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Last King of Scotland",
+                "released_year": 2006,
+                "runtime": 123,
+                "imdb_rating": 7.7,
+                "meta_score": 74,
+                "director": "Kevin Macdonald",
+                "stars": [
+                    "James McAvoy",
+                    "Forest Whitaker",
+                    "Gillian Anderson",
+                    "Kerry Washington"
+                ],
+                "no_of_votes": 175355,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "History"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Zodiac",
+                "released_year": 2007,
+                "runtime": 157,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "David Fincher",
+                "stars": [
+                    "Jake Gyllenhaal",
+                    "Robert Downey Jr.",
+                    "Mark Ruffalo",
+                    "Anthony Edwards"
+                ],
+                "no_of_votes": 466080,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Mystery"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Lucky Number Slevin",
+                "released_year": 2006,
+                "runtime": 110,
+                "imdb_rating": 7.7,
+                "meta_score": 53,
+                "director": "Paul McGuigan",
+                "stars": [
+                    "Josh Hartnett",
+                    "Ben Kingsley",
+                    "Morgan Freeman",
+                    "Lucy Liu"
+                ],
+                "no_of_votes": 299524,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Joyeux Noël",
+                "released_year": 2005,
+                "runtime": 116,
+                "imdb_rating": 7.7,
+                "meta_score": 70,
+                "director": "Christian Carion",
+                "stars": [
+                    "Diane Kruger",
+                    "Benno Fürmann",
+                    "Guillaume Canet",
+                    "Natalie Dessay"
+                ],
+                "no_of_votes": 28003,
+                "genres": [
+                    "Drama",
+                    "History",
+                    "Music"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Control",
+                "released_year": 2007,
+                "runtime": 122,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Anton Corbijn",
+                "stars": [
+                    "Sam Riley",
+                    "Samantha Morton",
+                    "Craig Parkinson",
+                    "Alexandra Maria Lara"
+                ],
+                "no_of_votes": 61609,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "Music"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Tangled",
+                "released_year": 2010,
+                "runtime": 100,
+                "imdb_rating": 7.7,
+                "meta_score": 71,
+                "director": "Nathan Greno",
+                "stars": [
+                    "Byron Howard",
+                    "Mandy Moore",
+                    "Zachary Levi",
+                    "Donna Murphy"
+                ],
+                "no_of_votes": 405922,
+                "genres": [
+                    "Animation",
+                    "Adventure",
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Zwartboek",
+                "released_year": 2006,
+                "runtime": 145,
+                "imdb_rating": 7.7,
+                "meta_score": 71,
+                "director": "Paul Verhoeven",
+                "stars": [
+                    "Carice van Houten",
+                    "Sebastian Koch",
+                    "Thom Hoffman",
+                    "Halina Reijn"
+                ],
+                "no_of_votes": 72643,
+                "genres": [
+                    "Drama",
+                    "Thriller",
+                    "War"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Brokeback Mountain",
+                "released_year": 2005,
+                "runtime": 134,
+                "imdb_rating": 7.7,
+                "meta_score": 87,
+                "director": "Ang Lee",
+                "stars": [
+                    "Jake Gyllenhaal",
+                    "Heath Ledger",
+                    "Michelle Williams",
+                    "Randy Quaid"
+                ],
+                "no_of_votes": 323103,
+                "genres": [
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "3:10 to Yuma",
+                "released_year": 2007,
+                "runtime": 122,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "James Mangold",
+                "stars": [
+                    "Russell Crowe",
+                    "Christian Bale",
+                    "Ben Foster",
+                    "Logan Lerman"
+                ],
+                "no_of_votes": 288797,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Crash",
+                "released_year": 2004,
+                "runtime": 112,
+                "imdb_rating": 7.7,
+                "meta_score": 66,
+                "director": "Paul Haggis",
+                "stars": [
+                    "Don Cheadle",
+                    "Sandra Bullock",
+                    "Thandie Newton",
+                    "Karina Arroyave"
+                ],
+                "no_of_votes": 419483,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Kung fu",
+                "released_year": 2004,
+                "runtime": 99,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Stephen Chow",
+                "stars": [
+                    "Stephen Chow",
+                    "Wah Yuen",
+                    "Qiu Yuen",
+                    "Siu-Lung Leung"
+                ],
+                "no_of_votes": 127250,
+                "genres": [
+                    "Action",
+                    "Comedy",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Bourne Supremacy",
+                "released_year": 2004,
+                "runtime": 108,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Paul Greengrass",
+                "stars": [
+                    "Matt Damon",
+                    "Franka Potente",
+                    "Joan Allen",
+                    "Brian Cox"
+                ],
+                "no_of_votes": 434841,
+                "genres": [
+                    "Action",
+                    "Mystery",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Machinist",
+                "released_year": 2004,
+                "runtime": 101,
+                "imdb_rating": 7.7,
+                "meta_score": 61,
+                "director": "Brad Anderson",
+                "stars": [
+                    "Christian Bale",
+                    "Jennifer Jason Leigh",
+                    "Aitana Sánchez-Gijón",
+                    "John Sharian"
+                ],
+                "no_of_votes": 358432,
+                "genres": [
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Ray",
+                "released_year": 2004,
+                "runtime": 152,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Taylor Hackford",
+                "stars": [
+                    "Jamie Foxx",
+                    "Regina King",
+                    "Kerry Washington",
+                    "Clifton Powell"
+                ],
+                "no_of_votes": 138356,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "Music"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Lost in Translation",
+                "released_year": 2003,
+                "runtime": 102,
+                "imdb_rating": 7.7,
+                "meta_score": 89,
+                "director": "Sofia Coppola",
+                "stars": [
+                    "Bill Murray",
+                    "Scarlett Johansson",
+                    "Giovanni Ribisi",
+                    "Anna Faris"
+                ],
+                "no_of_votes": 415074,
+                "genres": [
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Harry Potter and the Goblet of Fire",
+                "released_year": 2005,
+                "runtime": 157,
+                "imdb_rating": 7.7,
+                "meta_score": 81,
+                "director": "Mike Newell",
+                "stars": [
+                    "Daniel Radcliffe",
+                    "Emma Watson",
+                    "Rupert Grint",
+                    "Eric Sykes"
+                ],
+                "no_of_votes": 548619,
+                "genres": [
+                    "Adventure",
+                    "Family",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Man on Fire",
+                "released_year": 2004,
+                "runtime": 146,
+                "imdb_rating": 7.7,
+                "meta_score": 47,
+                "director": "Tony Scott",
+                "stars": [
+                    "Denzel Washington",
+                    "Christopher Walken",
+                    "Dakota Fanning",
+                    "Radha Mitchell"
+                ],
+                "no_of_votes": 329592,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Coraline",
+                "released_year": 2009,
+                "runtime": 100,
+                "imdb_rating": 7.7,
+                "meta_score": 80,
+                "director": "Henry Selick",
+                "stars": [
+                    "Dakota Fanning",
+                    "Teri Hatcher",
+                    "John Hodgman",
+                    "Jennifer Saunders"
+                ],
+                "no_of_votes": 197761,
+                "genres": [
+                    "Animation",
+                    "Drama",
+                    "Family"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Last Samurai",
+                "released_year": 2003,
+                "runtime": 154,
+                "imdb_rating": 7.7,
+                "meta_score": 55,
+                "director": "Edward Zwick",
+                "stars": [
+                    "Tom Cruise",
+                    "Ken Watanabe",
+                    "Billy Connolly",
+                    "William Atherton"
+                ],
+                "no_of_votes": 400049,
+                "genres": [
+                    "Action",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Magdalene Sisters",
+                "released_year": 2002,
+                "runtime": 114,
+                "imdb_rating": 7.7,
+                "meta_score": 83,
+                "director": "Peter Mullan",
+                "stars": [
+                    "Eileen Walsh",
+                    "Dorothy Duffy",
+                    "Nora-Jane Noone",
+                    "Anne-Marie Duff"
+                ],
+                "no_of_votes": 25938,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Good Bye Lenin!",
+                "released_year": 2003,
+                "runtime": 121,
+                "imdb_rating": 7.7,
+                "meta_score": 68,
+                "director": "Wolfgang Becker",
+                "stars": [
+                    "Daniel Brühl",
+                    "Katrin Saß",
+                    "Chulpan Khamatova",
+                    "Florian Lukas"
+                ],
+                "no_of_votes": 137981,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "In America",
+                "released_year": 2002,
+                "runtime": 105,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "Jim Sheridan",
+                "stars": [
+                    "Paddy Considine",
+                    "Samantha Morton",
+                    "Djimon Hounsou",
+                    "Sarah Bolger"
+                ],
+                "no_of_votes": 40403,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "I Am Sam",
+                "released_year": 2001,
+                "runtime": 132,
+                "imdb_rating": 7.7,
+                "meta_score": 28,
+                "director": "Jessie Nelson",
+                "stars": [
+                    "Sean Penn",
+                    "Michelle Pfeiffer",
+                    "Dakota Fanning",
+                    "Dianne Wiest"
+                ],
+                "no_of_votes": 142863,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Adaptation.",
+                "released_year": 2002,
+                "runtime": 115,
+                "imdb_rating": 7.7,
+                "meta_score": 83,
+                "director": "Spike Jonze",
+                "stars": [
+                    "Nicolas Cage",
+                    "Meryl Streep",
+                    "Chris Cooper",
+                    "Tilda Swinton"
+                ],
+                "no_of_votes": 178565,
+                "genres": [
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Black Hawk Down",
+                "released_year": 2001,
+                "runtime": 144,
+                "imdb_rating": 7.7,
+                "meta_score": 74,
+                "director": "Ridley Scott",
+                "stars": [
+                    "Josh Hartnett",
+                    "Ewan McGregor",
+                    "Tom Sizemore",
+                    "Eric Bana"
+                ],
+                "no_of_votes": 364254,
+                "genres": [
+                    "Drama",
+                    "History",
+                    "War"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Road to Perdition",
+                "released_year": 2002,
+                "runtime": 117,
+                "imdb_rating": 7.7,
+                "meta_score": 72,
+                "director": "Sam Mendes",
+                "stars": [
+                    "Tom Hanks",
+                    "Tyler Hoechlin",
+                    "Rob Maxey",
+                    "Liam Aiken"
+                ],
+                "no_of_votes": 246840,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Das Experiment",
+                "released_year": 2001,
+                "runtime": 120,
+                "imdb_rating": 7.7,
+                "meta_score": 60,
+                "director": "Oliver Hirschbiegel",
+                "stars": [
+                    "Moritz Bleibtreu",
+                    "Christian Berkel",
+                    "Oliver Stokowski",
+                    "Wotan Wilke Möhring"
+                ],
+                "no_of_votes": 90842,
+                "genres": [
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Billy Elliot",
+                "released_year": 2000,
+                "runtime": 110,
+                "imdb_rating": 7.7,
+                "meta_score": 74,
+                "director": "Stephen Daldry",
+                "stars": [
+                    "Jamie Bell",
+                    "Julie Walters",
+                    "Jean Heywood",
+                    "Jamie Draven"
+                ],
+                "no_of_votes": 126770,
+                "genres": [
+                    "Drama",
+                    "Music"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Hedwig and the Angry Inch",
+                "released_year": 2001,
+                "runtime": 95,
+                "imdb_rating": 7.7,
+                "meta_score": 85,
+                "director": "John Cameron Mitchell",
+                "stars": [
+                    "John Cameron Mitchell",
+                    "Miriam Shor",
+                    "Stephen Trask",
+                    "Theodore Liscinski"
+                ],
+                "no_of_votes": 31957,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Music"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Ocean's Eleven",
+                "released_year": 2001,
+                "runtime": 116,
+                "imdb_rating": 7.7,
+                "meta_score": 74,
+                "director": "Steven Soderbergh",
+                "stars": [
+                    "George Clooney",
+                    "Brad Pitt",
+                    "Julia Roberts",
+                    "Matt Damon"
+                ],
+                "no_of_votes": 516372,
+                "genres": [
+                    "Crime",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Vampire Hunter D: Bloodlust",
+                "released_year": 2000,
+                "runtime": 103,
+                "imdb_rating": 7.7,
+                "meta_score": 62,
+                "director": "Yoshiaki Kawajiri",
+                "stars": [
+                    "Andrew Philpot",
+                    "John Rafter Lee",
+                    "Pamela Adlon",
+                    "Wendee Lee"
+                ],
+                "no_of_votes": 29210,
+                "genres": [
+                    "Animation",
+                    "Action",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "O Brother, Where Art Thou?",
+                "released_year": 2000,
+                "runtime": 107,
+                "imdb_rating": 7.7,
+                "meta_score": 69,
+                "director": "Joel Coen",
+                "stars": [
+                    "Ethan Coen",
+                    "George Clooney",
+                    "John Turturro",
+                    "Tim Blake Nelson"
+                ],
+                "no_of_votes": 286742,
+                "genres": [
+                    "Adventure",
+                    "Comedy",
+                    "Crime"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Interstate 60: Episodes of the Road",
+                "released_year": 2002,
+                "runtime": 116,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Bob Gale",
+                "stars": [
+                    "James Marsden",
+                    "Gary Oldman",
+                    "Kurt Russell",
+                    "Matthew Edison"
+                ],
+                "no_of_votes": 29999,
+                "genres": [
+                    "Adventure",
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "South Park: Bigger, Longer & Uncut",
+                "released_year": 1999,
+                "runtime": 81,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Trey Parker",
+                "stars": [
+                    "Trey Parker",
+                    "Matt Stone",
+                    "Mary Kay Bergman",
+                    "Isaac Hayes"
+                ],
+                "no_of_votes": 192112,
+                "genres": [
+                    "Animation",
+                    "Comedy",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Office Space",
+                "released_year": 1999,
+                "runtime": 89,
+                "imdb_rating": 7.7,
+                "meta_score": 68,
+                "director": "Mike Judge",
+                "stars": [
+                    "Ron Livingston",
+                    "Jennifer Aniston",
+                    "David Herman",
+                    "Ajay Naidu"
+                ],
+                "no_of_votes": 241575,
+                "genres": [
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Happiness",
+                "released_year": 1998,
+                "runtime": 134,
+                "imdb_rating": 7.7,
+                "meta_score": 81,
+                "director": "Todd Solondz",
+                "stars": [
+                    "Jane Adams",
+                    "Jon Lovitz",
+                    "Philip Seymour Hoffman",
+                    "Dylan Baker"
+                ],
+                "no_of_votes": 66408,
+                "genres": [
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Training Day",
+                "released_year": 2001,
+                "runtime": 122,
+                "imdb_rating": 7.7,
+                "meta_score": 69,
+                "director": "Antoine Fuqua",
+                "stars": [
+                    "Denzel Washington",
+                    "Ethan Hawke",
+                    "Scott Glenn",
+                    "Tom Berenger"
+                ],
+                "no_of_votes": 390247,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Rushmore",
+                "released_year": 1998,
+                "runtime": 93,
+                "imdb_rating": 7.7,
+                "meta_score": 86,
+                "director": "Wes Anderson",
+                "stars": [
+                    "Jason Schwartzman",
+                    "Bill Murray",
+                    "Olivia Williams",
+                    "Seymour Cassel"
+                ],
+                "no_of_votes": 169229,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Abre los ojos",
+                "released_year": 1997,
+                "runtime": 119,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Alejandro Amenábar",
+                "stars": [
+                    "Eduardo Noriega",
+                    "Penélope Cruz",
+                    "Chete Lera",
+                    "Fele Martínez"
+                ],
+                "no_of_votes": 64082,
+                "genres": [
+                    "Drama",
+                    "Mystery",
+                    "Sci-Fi"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Being John Malkovich",
+                "released_year": 1999,
+                "runtime": 113,
+                "imdb_rating": 7.7,
+                "meta_score": 90,
+                "director": "Spike Jonze",
+                "stars": [
+                    "John Cusack",
+                    "Cameron Diaz",
+                    "Catherine Keener",
+                    "John Malkovich"
+                ],
+                "no_of_votes": 312542,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "As Good as It Gets",
+                "released_year": 1997,
+                "runtime": 139,
+                "imdb_rating": 7.7,
+                "meta_score": 67,
+                "director": "James L. Brooks",
+                "stars": [
+                    "Jack Nicholson",
+                    "Helen Hunt",
+                    "Greg Kinnear",
+                    "Cuba Gooding Jr."
+                ],
+                "no_of_votes": 275755,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Fifth Element",
+                "released_year": 1997,
+                "runtime": 126,
+                "imdb_rating": 7.7,
+                "meta_score": 52,
+                "director": "Luc Besson",
+                "stars": [
+                    "Bruce Willis",
+                    "Milla Jovovich",
+                    "Gary Oldman",
+                    "Ian Holm"
+                ],
+                "no_of_votes": 434125,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Sci-Fi"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Le dîner de cons",
+                "released_year": 1998,
+                "runtime": 80,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Francis Veber",
+                "stars": [
+                    "Thierry Lhermitte",
+                    "Jacques Villeret",
+                    "Francis Huster",
+                    "Daniel Prévost"
+                ],
+                "no_of_votes": 37424,
+                "genres": [
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Donnie Brasco",
+                "released_year": 1997,
+                "runtime": 127,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "Mike Newell",
+                "stars": [
+                    "Al Pacino",
+                    "Johnny Depp",
+                    "Michael Madsen",
+                    "Bruno Kirby"
+                ],
+                "no_of_votes": 279318,
+                "genres": [
+                    "Biography",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Shine",
+                "released_year": 1996,
+                "runtime": 105,
+                "imdb_rating": 7.7,
+                "meta_score": 87,
+                "director": "Scott Hicks",
+                "stars": [
+                    "Geoffrey Rush",
+                    "Armin Mueller-Stahl",
+                    "Justin Braine",
+                    "Sonia Todd"
+                ],
+                "no_of_votes": 51350,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "Music"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Primal Fear",
+                "released_year": 1996,
+                "runtime": 129,
+                "imdb_rating": 7.7,
+                "meta_score": 47,
+                "director": "Gregory Hoblit",
+                "stars": [
+                    "Richard Gere",
+                    "Laura Linney",
+                    "Edward Norton",
+                    "John Mahoney"
+                ],
+                "no_of_votes": 189716,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Mystery"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Hamlet",
+                "released_year": 1996,
+                "runtime": 242,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Kenneth Branagh",
+                "stars": [
+                    "Kenneth Branagh",
+                    "Julie Christie",
+                    "Derek Jacobi",
+                    "Kate Winslet"
+                ],
+                "no_of_votes": 35991,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "A Little Princess",
+                "released_year": 1995,
+                "runtime": 97,
+                "imdb_rating": 7.7,
+                "meta_score": 83,
+                "director": "Alfonso Cuarón",
+                "stars": [
+                    "Liesel Matthews",
+                    "Eleanor Bron",
+                    "Liam Cunningham",
+                    "Rusty Schwimmer"
+                ],
+                "no_of_votes": 32236,
+                "genres": [
+                    "Drama",
+                    "Family",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Do lok tin si",
+                "released_year": 1995,
+                "runtime": 99,
+                "imdb_rating": 7.7,
+                "meta_score": 71,
+                "director": "Kar-Wai Wong",
+                "stars": [
+                    "Leon Lai",
+                    "Michelle Reis",
+                    "Takeshi Kaneshiro",
+                    "Charlie Yeung"
+                ],
+                "no_of_votes": 26429,
+                "genres": [
+                    "Comedy",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Il postino",
+                "released_year": 1994,
+                "runtime": 108,
+                "imdb_rating": 7.7,
+                "meta_score": 81,
+                "director": "Michael Radford",
+                "stars": [
+                    "Massimo Troisi",
+                    "Massimo Troisi",
+                    "Philippe Noiret",
+                    "Maria Grazia Cucinotta"
+                ],
+                "no_of_votes": 33600,
+                "genres": [
+                    "Biography",
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Clerks",
+                "released_year": 1994,
+                "runtime": 92,
+                "imdb_rating": 7.7,
+                "meta_score": 70,
+                "director": "Kevin Smith",
+                "stars": [
+                    "Brian O'Halloran",
+                    "Jeff Anderson",
+                    "Marilyn Ghigliotti",
+                    "Lisa Spoonauer"
+                ],
+                "no_of_votes": 211450,
+                "genres": [
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Short Cuts",
+                "released_year": 1993,
+                "runtime": 188,
+                "imdb_rating": 7.7,
+                "meta_score": 79,
+                "director": "Robert Altman",
+                "stars": [
+                    "Andie MacDowell",
+                    "Julianne Moore",
+                    "Tim Robbins",
+                    "Bruce Davison"
+                ],
+                "no_of_votes": 42275,
+                "genres": [
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Philadelphia",
+                "released_year": 1993,
+                "runtime": 125,
+                "imdb_rating": 7.7,
+                "meta_score": 66,
+                "director": "Jonathan Demme",
+                "stars": [
+                    "Tom Hanks",
+                    "Denzel Washington",
+                    "Roberta Maxwell",
+                    "Buzz Kilman"
+                ],
+                "no_of_votes": 224169,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Muppet Christmas Carol",
+                "released_year": 1992,
+                "runtime": 85,
+                "imdb_rating": 7.7,
+                "meta_score": 64,
+                "director": "Brian Henson",
+                "stars": [
+                    "Michael Caine",
+                    "Kermit the Frog",
+                    "Dave Goelz",
+                    "Miss Piggy"
+                ],
+                "no_of_votes": 50298,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Family"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Malcolm X",
+                "released_year": 1992,
+                "runtime": 202,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Spike Lee",
+                "stars": [
+                    "Denzel Washington",
+                    "Angela Bassett",
+                    "Delroy Lindo",
+                    "Spike Lee"
+                ],
+                "no_of_votes": 85819,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "History"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Last of the Mohicans",
+                "released_year": 1992,
+                "runtime": 112,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "Michael Mann",
+                "stars": [
+                    "Daniel Day-Lewis",
+                    "Madeleine Stowe",
+                    "Russell Means",
+                    "Eric Schweig"
+                ],
+                "no_of_votes": 150409,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Kurenai no buta",
+                "released_year": 1992,
+                "runtime": 94,
+                "imdb_rating": 7.7,
+                "meta_score": 83,
+                "director": "Hayao Miyazaki",
+                "stars": [
+                    "Shûichirô Moriyama",
+                    "Tokiko Katô",
+                    "Bunshi Katsura Vi",
+                    "Tsunehiko Kamijô"
+                ],
+                "no_of_votes": 77798,
+                "genres": [
+                    "Animation",
+                    "Adventure",
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Glengarry Glen Ross",
+                "released_year": 1992,
+                "runtime": 100,
+                "imdb_rating": 7.7,
+                "meta_score": 82,
+                "director": "James Foley",
+                "stars": [
+                    "Al Pacino",
+                    "Jack Lemmon",
+                    "Alec Baldwin",
+                    "Alan Arkin"
+                ],
+                "no_of_votes": 95826,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Mystery"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "A Few Good Men",
+                "released_year": 1992,
+                "runtime": 138,
+                "imdb_rating": 7.7,
+                "meta_score": 62,
+                "director": "Rob Reiner",
+                "stars": [
+                    "Tom Cruise",
+                    "Jack Nicholson",
+                    "Demi Moore",
+                    "Kevin Bacon"
+                ],
+                "no_of_votes": 235388,
+                "genres": [
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Fried Green Tomatoes",
+                "released_year": 1991,
+                "runtime": 130,
+                "imdb_rating": 7.7,
+                "meta_score": 64,
+                "director": "Jon Avnet",
+                "stars": [
+                    "Kathy Bates",
+                    "Jessica Tandy",
+                    "Mary Stuart Masterson",
+                    "Mary-Louise Parker"
+                ],
+                "no_of_votes": 66941,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Barton Fink",
+                "released_year": 1991,
+                "runtime": 116,
+                "imdb_rating": 7.7,
+                "meta_score": 69,
+                "director": "Joel Coen",
+                "stars": [
+                    "Ethan Coen",
+                    "John Turturro",
+                    "John Goodman",
+                    "Judy Davis"
+                ],
+                "no_of_votes": 113240,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Miller's Crossing",
+                "released_year": 1990,
+                "runtime": 115,
+                "imdb_rating": 7.7,
+                "meta_score": 66,
+                "director": "Joel Coen",
+                "stars": [
+                    "Ethan Coen",
+                    "Gabriel Byrne",
+                    "Albert Finney",
+                    "John Turturro"
+                ],
+                "no_of_votes": 125822,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Who Framed Roger Rabbit",
+                "released_year": 1988,
+                "runtime": 104,
+                "imdb_rating": 7.7,
+                "meta_score": 83,
+                "director": "Robert Zemeckis",
+                "stars": [
+                    "Bob Hoskins",
+                    "Christopher Lloyd",
+                    "Joanna Cassidy",
+                    "Charles Fleischer"
+                ],
+                "no_of_votes": 182009,
+                "genres": [
+                    "Animation",
+                    "Adventure",
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Spoorloos",
+                "released_year": 1988,
+                "runtime": 107,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "George Sluizer",
+                "stars": [
+                    "Bernard-Pierre Donnadieu",
+                    "Gene Bervoets",
+                    "Johanna ter Steege",
+                    "Gwen Eckhaus"
+                ],
+                "no_of_votes": 33982,
+                "genres": [
+                    "Mystery",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Withnail & I",
+                "released_year": 1987,
+                "runtime": 107,
+                "imdb_rating": 7.7,
+                "meta_score": 84,
+                "director": "Bruce Robinson",
+                "stars": [
+                    "Richard E. Grant",
+                    "Paul McGann",
+                    "Richard Griffiths",
+                    "Ralph Brown"
+                ],
+                "no_of_votes": 40396,
+                "genres": [
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Last Emperor",
+                "released_year": 1987,
+                "runtime": 163,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "Bernardo Bertolucci",
+                "stars": [
+                    "John Lone",
+                    "Joan Chen",
+                    "Peter O'Toole",
+                    "Ruocheng Ying"
+                ],
+                "no_of_votes": 94326,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "History"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Empire of the Sun",
+                "released_year": 1987,
+                "runtime": 153,
+                "imdb_rating": 7.7,
+                "meta_score": 62,
+                "director": "Steven Spielberg",
+                "stars": [
+                    "Christian Bale",
+                    "John Malkovich",
+                    "Miranda Richardson",
+                    "Nigel Havers"
+                ],
+                "no_of_votes": 115677,
+                "genres": [
+                    "Action",
+                    "Drama",
+                    "History"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Der Name der Rose",
+                "released_year": 1986,
+                "runtime": 130,
+                "imdb_rating": 7.7,
+                "meta_score": 54,
+                "director": "Jean-Jacques Annaud",
+                "stars": [
+                    "Sean Connery",
+                    "Christian Slater",
+                    "Helmut Qualtinger",
+                    "Elya Baskin"
+                ],
+                "no_of_votes": 102031,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Mystery"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Blue Velvet",
+                "released_year": 1986,
+                "runtime": 120,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "David Lynch",
+                "stars": [
+                    "Isabella Rossellini",
+                    "Kyle MacLachlan",
+                    "Dennis Hopper",
+                    "Laura Dern"
+                ],
+                "no_of_votes": 181285,
+                "genres": [
+                    "Drama",
+                    "Mystery",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Purple Rose of Cairo",
+                "released_year": 1985,
+                "runtime": 82,
+                "imdb_rating": 7.7,
+                "meta_score": 75,
+                "director": "Woody Allen",
+                "stars": [
+                    "Mia Farrow",
+                    "Jeff Daniels",
+                    "Danny Aiello",
+                    "Irving Metzman"
+                ],
+                "no_of_votes": 47102,
+                "genres": [
+                    "Comedy",
+                    "Fantasy",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "After Hours",
+                "released_year": 1985,
+                "runtime": 97,
+                "imdb_rating": 7.7,
+                "meta_score": 90,
+                "director": "Martin Scorsese",
+                "stars": [
+                    "Griffin Dunne",
+                    "Rosanna Arquette",
+                    "Verna Bloom",
+                    "Tommy Chong"
+                ],
+                "no_of_votes": 59635,
+                "genres": [
+                    "Comedy",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Zelig",
+                "released_year": 1983,
+                "runtime": 79,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Woody Allen",
+                "stars": [
+                    "Woody Allen",
+                    "Mia Farrow",
+                    "Patrick Horgan",
+                    "John Buckwalter"
+                ],
+                "no_of_votes": 39881,
+                "genres": [
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Verdict",
+                "released_year": 1982,
+                "runtime": 129,
+                "imdb_rating": 7.7,
+                "meta_score": 77,
+                "director": "Sidney Lumet",
+                "stars": [
+                    "Paul Newman",
+                    "Charlotte Rampling",
+                    "Jack Warden",
+                    "James Mason"
+                ],
+                "no_of_votes": 36096,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Star Trek II: The Wrath of Khan",
+                "released_year": 1982,
+                "runtime": 113,
+                "imdb_rating": 7.7,
+                "meta_score": 67,
+                "director": "Nicholas Meyer",
+                "stars": [
+                    "William Shatner",
+                    "Leonard Nimoy",
+                    "DeForest Kelley",
+                    "James Doohan"
+                ],
+                "no_of_votes": 112704,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Sci-Fi"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "First Blood",
+                "released_year": 1982,
+                "runtime": 93,
+                "imdb_rating": 7.7,
+                "meta_score": 61,
+                "director": "Ted Kotcheff",
+                "stars": [
+                    "Sylvester Stallone",
+                    "Brian Dennehy",
+                    "Richard Crenna",
+                    "Bill McKinney"
+                ],
+                "no_of_votes": 226541,
+                "genres": [
+                    "Action",
+                    "Adventure"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Ordinary People",
+                "released_year": 1980,
+                "runtime": 124,
+                "imdb_rating": 7.7,
+                "meta_score": 86,
+                "director": "Robert Redford",
+                "stars": [
+                    "Donald Sutherland",
+                    "Mary Tyler Moore",
+                    "Judd Hirsch",
+                    "Timothy Hutton"
+                ],
+                "no_of_votes": 47099,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Airplane!",
+                "released_year": 1980,
+                "runtime": 88,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Jim Abrahams",
+                "stars": [
+                    "David Zucker",
+                    "Jerry Zucker",
+                    "Robert Hays",
+                    "Julie Hagerty"
+                ],
+                "no_of_votes": 214882,
+                "genres": [
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Rupan sansei: Kariosutoro no shiro",
+                "released_year": 1979,
+                "runtime": 100,
+                "imdb_rating": 7.7,
+                "meta_score": 71,
+                "director": "Hayao Miyazaki",
+                "stars": [
+                    "Yasuo Yamada",
+                    "Eiko Masuyama",
+                    "Kiyoshi Kobayashi",
+                    "Makio Inoue"
+                ],
+                "no_of_votes": 27014,
+                "genres": [
+                    "Animation",
+                    "Adventure",
+                    "Family"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Halloween",
+                "released_year": 1978,
+                "runtime": 91,
+                "imdb_rating": 7.7,
+                "meta_score": 87,
+                "director": "John Carpenter",
+                "stars": [
+                    "Donald Pleasence",
+                    "Jamie Lee Curtis",
+                    "Tony Moran",
+                    "Nancy Kyes"
+                ],
+                "no_of_votes": 233106,
+                "genres": [
+                    "Horror",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Le locataire",
+                "released_year": 1976,
+                "runtime": 126,
+                "imdb_rating": 7.7,
+                "meta_score": 71,
+                "director": "Roman Polanski",
+                "stars": [
+                    "Roman Polanski",
+                    "Isabelle Adjani",
+                    "Melvyn Douglas",
+                    "Jo Van Fleet"
+                ],
+                "no_of_votes": 39889,
+                "genres": [
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Love and Death",
+                "released_year": 1975,
+                "runtime": 85,
+                "imdb_rating": 7.7,
+                "meta_score": 89,
+                "director": "Woody Allen",
+                "stars": [
+                    "Woody Allen",
+                    "Diane Keaton",
+                    "Georges Adet",
+                    "Frank Adu"
+                ],
+                "no_of_votes": 36037,
+                "genres": [
+                    "Comedy",
+                    "War"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Taking of Pelham One Two Three",
+                "released_year": 1974,
+                "runtime": 104,
+                "imdb_rating": 7.7,
+                "meta_score": 68,
+                "director": "Joseph Sargent",
+                "stars": [
+                    "Walter Matthau",
+                    "Robert Shaw",
+                    "Martin Balsam",
+                    "Hector Elizondo"
+                ],
+                "no_of_votes": 26729,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Blazing Saddles",
+                "released_year": 1974,
+                "runtime": 93,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Mel Brooks",
+                "stars": [
+                    "Cleavon Little",
+                    "Gene Wilder",
+                    "Slim Pickens",
+                    "Harvey Korman"
+                ],
+                "no_of_votes": 125993,
+                "genres": [
+                    "Comedy",
+                    "Western"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Serpico",
+                "released_year": 1973,
+                "runtime": 130,
+                "imdb_rating": 7.7,
+                "meta_score": 87,
+                "director": "Sidney Lumet",
+                "stars": [
+                    "Al Pacino",
+                    "John Randolph",
+                    "Jack Kehoe",
+                    "Biff McGuire"
+                ],
+                "no_of_votes": 109941,
+                "genres": [
+                    "Biography",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Enter the Dragon",
+                "released_year": 1973,
+                "runtime": 102,
+                "imdb_rating": 7.7,
+                "meta_score": 83,
+                "director": "Robert Clouse",
+                "stars": [
+                    "Bruce Lee",
+                    "John Saxon",
+                    "Jim Kelly",
+                    "Ahna Capri"
+                ],
+                "no_of_votes": 96561,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Deliverance",
+                "released_year": 1972,
+                "runtime": 109,
+                "imdb_rating": 7.7,
+                "meta_score": 80,
+                "director": "John Boorman",
+                "stars": [
+                    "Jon Voight",
+                    "Burt Reynolds",
+                    "Ned Beatty",
+                    "Ronny Cox"
+                ],
+                "no_of_votes": 98740,
+                "genres": [
+                    "Adventure",
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The French Connection",
+                "released_year": 1971,
+                "runtime": 104,
+                "imdb_rating": 7.7,
+                "meta_score": 94,
+                "director": "William Friedkin",
+                "stars": [
+                    "Gene Hackman",
+                    "Roy Scheider",
+                    "Fernando Rey",
+                    "Tony Lo Bianco"
+                ],
+                "no_of_votes": 110075,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Dirty Harry",
+                "released_year": 1971,
+                "runtime": 102,
+                "imdb_rating": 7.7,
+                "meta_score": 90,
+                "director": "Don Siegel",
+                "stars": [
+                    "Clint Eastwood",
+                    "Andrew Robinson",
+                    "Harry Guardino",
+                    "Reni Santoni"
+                ],
+                "no_of_votes": 143292,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Where Eagles Dare",
+                "released_year": 1968,
+                "runtime": 158,
+                "imdb_rating": 7.7,
+                "meta_score": 63,
+                "director": "Brian G. Hutton",
+                "stars": [
+                    "Richard Burton",
+                    "Clint Eastwood",
+                    "Mary Ure",
+                    "Patrick Wymark"
+                ],
+                "no_of_votes": 51913,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "War"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Odd Couple",
+                "released_year": 1968,
+                "runtime": 105,
+                "imdb_rating": 7.7,
+                "meta_score": 86,
+                "director": "Gene Saks",
+                "stars": [
+                    "Jack Lemmon",
+                    "Walter Matthau",
+                    "John Fiedler",
+                    "Herb Edelman"
+                ],
+                "no_of_votes": 31572,
+                "genres": [
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Dirty Dozen",
+                "released_year": 1967,
+                "runtime": 150,
+                "imdb_rating": 7.7,
+                "meta_score": 73,
+                "director": "Robert Aldrich",
+                "stars": [
+                    "Lee Marvin",
+                    "Ernest Borgnine",
+                    "Charles Bronson",
+                    "John Cassavetes"
+                ],
+                "no_of_votes": 67183,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "War"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Belle de jour",
+                "released_year": 1967,
+                "runtime": 100,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Luis Buñuel",
+                "stars": [
+                    "Catherine Deneuve",
+                    "Jean Sorel",
+                    "Michel Piccoli",
+                    "Geneviève Page"
+                ],
+                "no_of_votes": 40274,
+                "genres": [
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "A Man for All Seasons",
+                "released_year": 1966,
+                "runtime": 120,
+                "imdb_rating": 7.7,
+                "meta_score": 72,
+                "director": "Fred Zinnemann",
+                "stars": [
+                    "Paul Scofield",
+                    "Wendy Hiller",
+                    "Robert Shaw",
+                    "Leo McKern"
+                ],
+                "no_of_votes": 31222,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "History"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Repulsion",
+                "released_year": 1965,
+                "runtime": 105,
+                "imdb_rating": 7.7,
+                "meta_score": 91,
+                "director": "Roman Polanski",
+                "stars": [
+                    "Catherine Deneuve",
+                    "Ian Hendry",
+                    "John Fraser",
+                    "Yvonne Furneaux"
+                ],
+                "no_of_votes": 48883,
+                "genres": [
+                    "Drama",
+                    "Horror",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Zulu",
+                "released_year": 1964,
+                "runtime": 138,
+                "imdb_rating": 7.7,
+                "meta_score": 77,
+                "director": "Cy Endfield",
+                "stars": [
+                    "Stanley Baker",
+                    "Jack Hawkins",
+                    "Ulla Jacobsson",
+                    "James Booth"
+                ],
+                "no_of_votes": 35999,
+                "genres": [
+                    "Drama",
+                    "History",
+                    "War"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Goldfinger",
+                "released_year": 1964,
+                "runtime": 110,
+                "imdb_rating": 7.7,
+                "meta_score": 87,
+                "director": "Guy Hamilton",
+                "stars": [
+                    "Sean Connery",
+                    "Gert Fröbe",
+                    "Honor Blackman",
+                    "Shirley Eaton"
+                ],
+                "no_of_votes": 174119,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Birds",
+                "released_year": 1963,
+                "runtime": 119,
+                "imdb_rating": 7.7,
+                "meta_score": 90,
+                "director": "Alfred Hitchcock",
+                "stars": [
+                    "Rod Taylor",
+                    "Tippi Hedren",
+                    "Jessica Tandy",
+                    "Suzanne Pleshette"
+                ],
+                "no_of_votes": 171739,
+                "genres": [
+                    "Drama",
+                    "Horror",
+                    "Mystery"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Cape Fear",
+                "released_year": 1962,
+                "runtime": 106,
+                "imdb_rating": 7.7,
+                "meta_score": 76,
+                "director": "J. Lee Thompson",
+                "stars": [
+                    "Gregory Peck",
+                    "Robert Mitchum",
+                    "Polly Bergen",
+                    "Lori Martin"
+                ],
+                "no_of_votes": 26457,
+                "genres": [
+                    "Drama",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Peeping Tom",
+                "released_year": 1960,
+                "runtime": 101,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Michael Powell",
+                "stars": [
+                    "Karlheinz Böhm",
+                    "Anna Massey",
+                    "Moira Shearer",
+                    "Maxine Audley"
+                ],
+                "no_of_votes": 31354,
+                "genres": [
+                    "Drama",
+                    "Horror",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Magnificent Seven",
+                "released_year": 1960,
+                "runtime": 128,
+                "imdb_rating": 7.7,
+                "meta_score": 74,
+                "director": "John Sturges",
+                "stars": [
+                    "Yul Brynner",
+                    "Steve McQueen",
+                    "Charles Bronson",
+                    "Eli Wallach"
+                ],
+                "no_of_votes": 87719,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Western"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Les yeux sans visage",
+                "released_year": 1960,
+                "runtime": 90,
+                "imdb_rating": 7.7,
+                "meta_score": 90,
+                "director": "Georges Franju",
+                "stars": [
+                    "Pierre Brasseur",
+                    "Alida Valli",
+                    "Juliette Mayniel",
+                    "Alexandre Rignault"
+                ],
+                "no_of_votes": 27620,
+                "genres": [
+                    "Drama",
+                    "Horror"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Invasion of the Body Snatchers",
+                "released_year": 1956,
+                "runtime": 80,
+                "imdb_rating": 7.7,
+                "meta_score": 92,
+                "director": "Don Siegel",
+                "stars": [
+                    "Kevin McCarthy",
+                    "Dana Wynter",
+                    "Larry Gates",
+                    "King Donovan"
+                ],
+                "no_of_votes": 44839,
+                "genres": [
+                    "Drama",
+                    "Horror",
+                    "Sci-Fi"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Rebel Without a Cause",
+                "released_year": 1955,
+                "runtime": 111,
+                "imdb_rating": 7.7,
+                "meta_score": 89,
+                "director": "Nicholas Ray",
+                "stars": [
+                    "James Dean",
+                    "Natalie Wood",
+                    "Saleo",
+                    "Jim Backus"
+                ],
+                "no_of_votes": 83363,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Ladykillers",
+                "released_year": 1955,
+                "runtime": 91,
+                "imdb_rating": 7.7,
+                "meta_score": 91,
+                "director": "Alexander Mackendrick",
+                "stars": [
+                    "Alec Guinness",
+                    "Peter Sellers",
+                    "Cecil Parker",
+                    "Herbert Lom"
+                ],
+                "no_of_votes": 26464,
+                "genres": [
+                    "Comedy",
+                    "Crime"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Sabrina",
+                "released_year": 1954,
+                "runtime": 113,
+                "imdb_rating": 7.7,
+                "meta_score": 72,
+                "director": "Billy Wilder",
+                "stars": [
+                    "Humphrey Bogart",
+                    "Audrey Hepburn",
+                    "William Holden",
+                    "Walter Hampden"
+                ],
+                "no_of_votes": 59415,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Quiet Man",
+                "released_year": 1952,
+                "runtime": 129,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "John Ford",
+                "stars": [
+                    "John Wayne",
+                    "Maureen O'Hara",
+                    "Barry Fitzgerald",
+                    "Ward Bond"
+                ],
+                "no_of_votes": 34677,
+                "genres": [
+                    "Comedy",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Day the Earth Stood Still",
+                "released_year": 1951,
+                "runtime": 92,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Robert Wise",
+                "stars": [
+                    "Michael Rennie",
+                    "Patricia Neal",
+                    "Hugh Marlowe",
+                    "Sam Jaffe"
+                ],
+                "no_of_votes": 76315,
+                "genres": [
+                    "Drama",
+                    "Sci-Fi"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The African Queen",
+                "released_year": 1951,
+                "runtime": 105,
+                "imdb_rating": 7.7,
+                "meta_score": 91,
+                "director": "John Huston",
+                "stars": [
+                    "Humphrey Bogart",
+                    "Katharine Hepburn",
+                    "Robert Morley",
+                    "Peter Bull"
+                ],
+                "no_of_votes": 71481,
+                "genres": [
+                    "Adventure",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Gilda",
+                "released_year": 1946,
+                "runtime": 110,
+                "imdb_rating": 7.7,
+                "meta_score": 78,
+                "director": "Charles Vidor",
+                "stars": [
+                    "Rita Hayworth",
+                    "Glenn Ford",
+                    "George Macready",
+                    "Joseph Calleia"
+                ],
+                "no_of_votes": 27991,
+                "genres": [
+                    "Drama",
+                    "Film-Noir",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Fantasia",
+                "released_year": 1940,
+                "runtime": 125,
+                "imdb_rating": 7.7,
+                "meta_score": 96,
+                "director": "James Algar",
+                "stars": [
+                    "Samuel Armstrong",
+                    "Ford Beebe Jr.",
+                    "Norman Ferguson",
+                    "David Hand"
+                ],
+                "no_of_votes": 88662,
+                "genres": [
+                    "Animation",
+                    "Family",
+                    "Fantasy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Invisible Man",
+                "released_year": 1933,
+                "runtime": 71,
+                "imdb_rating": 7.7,
+                "meta_score": 87,
+                "director": "James Whale",
+                "stars": [
+                    "Claude Rains",
+                    "Gloria Stuart",
+                    "William Harrigan",
+                    "Henry Travers"
+                ],
+                "no_of_votes": 30683,
+                "genres": [
+                    "Horror",
+                    "Sci-Fi"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Dark Waters",
+                "released_year": 2019,
+                "runtime": 126,
+                "imdb_rating": 7.6,
+                "meta_score": 73,
+                "director": "Todd Haynes",
+                "stars": [
+                    "Mark Ruffalo",
+                    "Anne Hathaway",
+                    "Tim Robbins",
+                    "Bill Pullman"
+                ],
+                "no_of_votes": 60408,
+                "genres": [
+                    "Biography",
+                    "Drama",
+                    "History"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Searching",
+                "released_year": 2018,
+                "runtime": 102,
+                "imdb_rating": 7.6,
+                "meta_score": 71,
+                "director": "Aneesh Chaganty",
+                "stars": [
+                    "John Cho",
+                    "Debra Messing",
+                    "Joseph Lee",
+                    "Michelle La"
+                ],
+                "no_of_votes": 140840,
+                "genres": [
+                    "Drama",
+                    "Mystery",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Once Upon a Time... in Hollywood",
+                "released_year": 2019,
+                "runtime": 161,
+                "imdb_rating": 7.6,
+                "meta_score": 83,
+                "director": "Quentin Tarantino",
+                "stars": [
+                    "Leonardo DiCaprio",
+                    "Brad Pitt",
+                    "Margot Robbie",
+                    "Emile Hirsch"
+                ],
+                "no_of_votes": 551309,
+                "genres": [
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Nelyubov",
+                "released_year": 2017,
+                "runtime": 127,
+                "imdb_rating": 7.6,
+                "meta_score": 86,
+                "director": "Andrey Zvyagintsev",
+                "stars": [
+                    "Maryana Spivak",
+                    "Aleksey Rozin",
+                    "Matvey Novikov",
+                    "Marina Vasileva"
+                ],
+                "no_of_votes": 29765,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Florida Project",
+                "released_year": 2017,
+                "runtime": 111,
+                "imdb_rating": 7.6,
+                "meta_score": 92,
+                "director": "Sean Baker",
+                "stars": [
+                    "Brooklynn Prince",
+                    "Bria Vinaite",
+                    "Willem Dafoe",
+                    "Christopher Rivera"
+                ],
+                "no_of_votes": 95181,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Just Mercy",
+                "released_year": 2019,
+                "runtime": 137,
+                "imdb_rating": 7.6,
+                "meta_score": 68,
+                "director": "Destin Daniel Cretton",
+                "stars": [
+                    "Michael B. Jordan",
+                    "Jamie Foxx",
+                    "Brie Larson",
+                    "Charlie Pye Jr."
+                ],
+                "no_of_votes": 46739,
+                "genres": [
+                    "Biography",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Gifted",
+                "released_year": 2017,
+                "runtime": 101,
+                "imdb_rating": 7.6,
+                "meta_score": 60,
+                "director": "Marc Webb",
+                "stars": [
+                    "Chris Evans",
+                    "Mckenna Grace",
+                    "Lindsay Duncan",
+                    "Octavia Spencer"
+                ],
+                "no_of_votes": 99643,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "The Peanut Butter Falcon",
+                "released_year": 2019,
+                "runtime": 97,
+                "imdb_rating": 7.6,
+                "meta_score": 70,
+                "director": "Tyler Nilson",
+                "stars": [
+                    "Michael Schwartz",
+                    "Zack Gottsagen",
+                    "Ann Owens",
+                    "Dakota Johnson"
+                ],
+                "no_of_votes": 66346,
+                "genres": [
+                    "Adventure",
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Victoria",
+                "released_year": 2015,
+                "runtime": 138,
+                "imdb_rating": 7.6,
+                "meta_score": 77,
+                "director": "Sebastian Schipper",
+                "stars": [
+                    "Laia Costa",
+                    "Frederick Lau",
+                    "Franz Rogowski",
+                    "Burak Yigit"
+                ],
+                "no_of_votes": 52903,
+                "genres": [
+                    "Crime",
+                    "Drama",
+                    "Romance"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Mustang",
+                "released_year": 2015,
+                "runtime": 97,
+                "imdb_rating": 7.6,
+                "meta_score": 83,
+                "director": "Deniz Gamze Ergüven",
+                "stars": [
+                    "Günes Sensoy",
+                    "Doga Zeynep Doguslu",
+                    "Tugba Sunguroglu",
+                    "Elit Iscan"
+                ],
+                "no_of_votes": 35785,
+                "genres": [
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Guardians of the Galaxy Vol. 2",
+                "released_year": 2017,
+                "runtime": 136,
+                "imdb_rating": 7.6,
+                "meta_score": 67,
+                "director": "James Gunn",
+                "stars": [
+                    "Chris Pratt",
+                    "Zoe Saldana",
+                    "Dave Bautista",
+                    "Vin Diesel"
+                ],
+                "no_of_votes": 569974,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Baby Driver",
+                "released_year": 2017,
+                "runtime": 113,
+                "imdb_rating": 7.6,
+                "meta_score": 86,
+                "director": "Edgar Wright",
+                "stars": [
+                    "Ansel Elgort",
+                    "Jon Bernthal",
+                    "Jon Hamm",
+                    "Eiza González"
+                ],
+                "no_of_votes": 439406,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Only the Brave",
+                "released_year": 2017,
+                "runtime": 134,
+                "imdb_rating": 7.6,
+                "meta_score": 72,
+                "director": "Joseph Kosinski",
+                "stars": [
+                    "Josh Brolin",
+                    "Miles Teller",
+                    "Jeff Bridges",
+                    "Jennifer Connelly"
+                ],
+                "no_of_votes": 58371,
+                "genres": [
+                    "Action",
+                    "Biography",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Bridge of Spies",
+                "released_year": 2015,
+                "runtime": 142,
+                "imdb_rating": 7.6,
+                "meta_score": 81,
+                "director": "Steven Spielberg",
+                "stars": [
+                    "Tom Hanks",
+                    "Mark Rylance",
+                    "Alan Alda",
+                    "Amy Ryan"
+                ],
+                "no_of_votes": 287659,
+                "genres": [
+                    "Drama",
+                    "History",
+                    "Thriller"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Incredibles 2",
+                "released_year": 2018,
+                "runtime": 118,
+                "imdb_rating": 7.6,
+                "meta_score": 80,
+                "director": "Brad Bird",
+                "stars": [
+                    "Craig T. Nelson",
+                    "Holly Hunter",
+                    "Sarah Vowell",
+                    "Huck Milner"
+                ],
+                "no_of_votes": 250057,
+                "genres": [
+                    "Animation",
+                    "Action",
+                    "Adventure"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Moana",
+                "released_year": 2016,
+                "runtime": 107,
+                "imdb_rating": 7.6,
+                "meta_score": 81,
+                "director": "Ron Clements",
+                "stars": [
+                    "John Musker",
+                    "Don Hall",
+                    "Chris Williams",
+                    "Auli'i Cravalho"
+                ],
+                "no_of_votes": 272784,
+                "genres": [
+                    "Animation",
+                    "Adventure",
+                    "Comedy"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Sicario",
+                "released_year": 2015,
+                "runtime": 121,
+                "imdb_rating": 7.6,
+                "meta_score": 82,
+                "director": "Denis Villeneuve",
+                "stars": [
+                    "Emily Blunt",
+                    "Josh Brolin",
+                    "Benicio Del Toro",
+                    "Jon Bernthal"
+                ],
+                "no_of_votes": 371291,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Creed",
+                "released_year": 2015,
+                "runtime": 133,
+                "imdb_rating": 7.6,
+                "meta_score": 82,
+                "director": "Ryan Coogler",
+                "stars": [
+                    "Michael B. Jordan",
+                    "Sylvester Stallone",
+                    "Tessa Thompson",
+                    "Phylicia Rashad"
+                ],
+                "no_of_votes": 247666,
+                "genres": [
+                    "Drama",
+                    "Sport"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Leviafan",
+                "released_year": 2014,
+                "runtime": 140,
+                "imdb_rating": 7.6,
+                "meta_score": 92,
+                "director": "Andrey Zvyagintsev",
+                "stars": [
+                    "Aleksey Serebryakov",
+                    "Elena Lyadova",
+                    "Roman Madyanov",
+                    "Vladimir Vdovichenkov"
+                ],
+                "no_of_votes": 49397,
+                "genres": [
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Hell or High Water",
+                "released_year": 2016,
+                "runtime": 102,
+                "imdb_rating": 7.6,
+                "meta_score": 88,
+                "director": "David Mackenzie",
+                "stars": [
+                    "Chris Pine",
+                    "Ben Foster",
+                    "Jeff Bridges",
+                    "Gil Birmingham"
+                ],
+                "no_of_votes": 204175,
+                "genres": [
+                    "Action",
+                    "Crime",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Philomena",
+                "released_year": 2013,
+                "runtime": 98,
+                "imdb_rating": 7.6,
+                "meta_score": 77,
+                "director": "Stephen Frears",
+                "stars": [
+                    "Judi Dench",
+                    "Steve Coogan",
+                    "Sophie Kennedy Clark",
+                    "Mare Winningham"
+                ],
+                "no_of_votes": 94212,
+                "genres": [
+                    "Biography",
+                    "Comedy",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "Dawn of the Planet of the Apes",
+                "released_year": 2014,
+                "runtime": 130,
+                "imdb_rating": 7.6,
+                "meta_score": 79,
+                "director": "Matt Reeves",
+                "stars": [
+                    "Gary Oldman",
+                    "Keri Russell",
+                    "Andy Serkis",
+                    "Kodi Smit-McPhee"
+                ],
+                "no_of_votes": 411599,
+                "genres": [
+                    "Action",
+                    "Adventure",
+                    "Drama"
+                ]
+            }
+        },
+        {
+            "movie": {
+                "series_title": "El cuerpo",
+                "released_year": 2012,
+                "runtime": 112,
+                "imdb_rating": 7.6,
+                "meta_score": 78,
+                "director": "Oriol Paulo",
+                "stars": [
+                    "Jose Coronado",
+                    "Hugo Silva",
+                    "Belén Rueda",
+                    "Aura Garrido"
+                ],
+                "no_of_votes": 57549,
+                "genres": [
+                    "Mystery",
+                    "Thriller"
+                ]
+            }
+        }
+    ]
+}

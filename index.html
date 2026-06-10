@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMDB Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="login-section">
+        <div class="login-box">
+            <h1>IMDB Explorer</h1>
+            <p class="subtitle">KLIJENTSKE WEB TEHNOLOGIJE</p>
+            <div class="field">
+                <label class="field-hint" for="text">Username mora imati biti u formatu npr: #123_avc</label>
+                <input id="username" type="text" placeholder="Unesi username:">
+            </div>
+            <div class="field">
+                <label class="field-hint" for="text">Sifra mora imati imati barem 5 slova ili brojeva na pocetku i jedan od sledecih znakova na kraju: # @ $ %</label>
+                <input id="password" type="password" placeholder="Unesi sifru:" >
+            </div>
+                <button id="loginBtn" class="btn-primary">Prijavi Se</button>
+        </div>
+    </section>
+
+    <!-- ==================== GLAVNA APLIKACIJA ==================== -->
+    <div id="app-section">
+
+        <header>
+            <h1>IMDB Explorer</h1>
+            <span class="user-badge" id="logged-user"></span>
+        </header>
+
+        <div class="main-layout">
+
+            <div>
+
+                <div class="section-title">Izvor podataka</div>
+                <div class="data-source-selector">
+                    <input type="radio" name="data-source" id="xmlRadio" value="xml" checked>
+                    <Label>XML</Label>
+                    <input type="radio" name="data-source" id="jsonRadio" value="json">
+                    <label>JSON</label>
+                    <button id="reload-btn">Ucitaj podatke</button>
+                </div>
+
+                <div class="section-title">Filteri</div>
+                <div class="filters">
+
+                    <div class="filter-group">
+                        <label for="titleFilterInput">Pretraga po naslovu</label>
+                        <input id="titleFilterInput" type="text" placeholder="Unesi naziv filma">
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="yearFilterInput">Godina izdanja</label>
+                        <select id="yearFilterInput">
+                            <option value="">- sve godine -</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="scoreFilterInput">Rejting</label>
+                        <select name="" id="scoreFilterInput">
+                            <option value="">- sve ocene -</option>
+                            <option value="bad">Los (0–49)</option>
+                            <option value="average">Prosecan (50-74)</option>
+                            <option value="good">Dobar (75-100)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="section-title">Filmovi</div>
+
+                <div id="no-results">Nema rezultata za zadate filtere</div>
+
+                <div class="table-wrap">
+                    <table id="movies-table">
+                        <thead>
+                            <tr>
+                                <th>Naslov</th>
+                                <th>Režiser</th>
+                                <th>Godina</th>
+                                <th>Meta score</th>
+                                <th>Žanr</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody id="movies-body">
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <div>
+
+                <div class="section-title">Sačuvani filmovi</div>
+                <div class="saved-panel">
+
+                    <div class="table-wrap">
+                        <table class="saved-table">
+                            <thead>
+                                <tr>
+                                    <th>Naslov</th>
+                                    <th>Meta score</th>
+                                </tr>
+                            </thead>
+                            <tbody id="saved-body">
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="stats-row">
+                        <div class="stat-card">
+                            <div class="stat-label">Ukupno</div>
+                            <div class="stat-value" id="total-saved">0</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Prosek</div>
+                            <div class="stat-value" id="average-score">0</div>
+                        </div>
+                    </div>
+
+                    <button id="clear-saved-btn" class="clear-btn">Ukloni sacuvane</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
